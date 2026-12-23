@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-23T00:01:38.337Z",
+        "reason": "builder decision recorded in DESIGN.md: Inter is the Latin UI workhorse paired with Noto Sans Georgian for a Georgian-first app; brief pinned colours, not a typeface"
+      }
+    ]
+  }
+}
